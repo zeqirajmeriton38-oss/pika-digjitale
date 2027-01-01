@@ -155,15 +155,14 @@ footer{background:#0b0d14;color:#fff;padding-block:28px}footer .in{display:flex;
 <svg viewBox="0 0 520 300" role="img" aria-label="Ilustrim i chat-it me mesazhe, përdorues dhe radio" font-family="Inter,sans-serif" font-size="17"><rect width="520" height="300" rx="16" fill="#10131f"/><path d="M380 0h124a16 16 0 0 1 16 16v224H380z" fill="#1a1f33"/><path d="M0 240h520v44a16 16 0 0 1-16 16H16a16 16 0 0 1-16-16z" fill="#232a47"/><rect x="24" y="26" width="200" height="44" rx="12" fill="#2450e6"/><rect x="24" y="84" width="270" height="44" rx="12" fill="#1f2640"/><rect x="146" y="142" width="210" height="44" rx="12" fill="#ffe14a"/><g fill="#fff"><text x="40" y="54">Përshëndetje!</text><text x="40" y="112">Kush do lojë të re?</text><text x="420" y="45">Ana</text><text x="420" y="83">Beni</text><text x="420" y="121">Drita</text><text x="84" y="276">Radio</text></g><text x="162" y="170" fill="#0b0d14">Unë! Si porositet?</text><g fill="#5fe3a1"><circle cx="404" cy="39" r="6"/><circle cx="404" cy="77" r="6"/><circle cx="404" cy="115" r="6"/></g><circle cx="46" cy="270" r="19" fill="#ffe14a"/><path d="M40 260v20l16-10z" fill="#0a0c15"/><path d="M160 270v0m16-8v16m16-22v28m16-20v12m16-18v24m16-14v4m16-16v28m16-20v12m16-16v20m16-12v4m16-16v28m16-22v16m16-12v8m16-16v24m16-16v8m16-14v20m16-12v4m16-12v20" stroke="#8fa9ff" stroke-width="5" stroke-linecap="round"/></svg></div></section>
 </main>
 <style>
-#chat{position:fixed;z-index:6;right:max(16px,env(safe-area-inset-right,0px));bottom:16px;width:min(360px,calc(100% - 32px));background:var(--bg);color:var(--ink);border:2px solid var(--blue);border-radius:16px 16px 4px 16px;box-shadow:0 10px 30px #0b0d1440;padding:14px 16px 16px;animation:up .35s ease-out}
+#chat{position:fixed;z-index:6;right:16px;bottom:16px;width:min(360px,calc(100% - 32px));background:var(--bg);color:var(--ink);border:2px solid var(--blue);border-radius:16px 16px 4px 16px;box-shadow:0 10px 30px #0b0d1440;padding:14px 16px 16px;animation:up .35s ease-out}
 #chat[hidden]{display:none}@keyframes up{from{transform:translateY(24px);opacity:0}}
-#chat header{all:unset;display:flex;align-items:center;gap:10px}#chat header b{font:600 17px "Space Grotesk",sans-serif;flex:1}
-#chat i{width:34px;height:34px;border-radius:50%;background:var(--hot);display:grid;place-items:center}#chat i::after{content:"";border:7px solid transparent;border-left:11px solid var(--blue);border-right:0;margin-left:3px}
+#chat>div{display:flex;align-items:center;gap:10px}#chat>div>b{font:600 17px "Space Grotesk",sans-serif;flex:1}
 #cx{width:44px;height:44px;margin:-6px -10px -6px 0;border:0;background:none;color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
-#ctx{display:grid;margin:10px 0 14px}#ctx span{grid-area:1/1}#ctx .g{visibility:hidden}
-.cb{display:flex;flex-wrap:wrap;gap:8px}.cb .btn{min-height:44px;padding:8px 14px;font-size:15px}.cb .pick{font-size:15px;padding:8px 14px}
+#ctx{margin:6px 0 12px;min-height:4.65em}#zn svg{margin-right:10px}
+#chat .cb{flex-wrap:wrap;gap:8px}.cb .pick{display:inline-flex;align-items:center;text-decoration:none}
 </style>
-<aside id="chat" hidden aria-label="Mirëseardhja"><header><i></i><b>Pika Digjitale</b><button id="cx" type="button" aria-label="Mbylle">×</button></header><p id="ctx"></p><div class="cb"><a class="btn" href="#sherbimet">Shiko paketat</a></div></aside>
+<aside id="chat" hidden aria-label="Mirëseardhja"><div><b>Pika Digjitale</b><button id="cx" type="button" aria-label="Mbylle">×</button></div><p id="ctx"></p><div class="cb"><button class="btn" id="zn" type="button"></button><a class="pick" href="#sherbimet">Shiko paketat</a></div></aside>
 <footer class="band"><div class="in"><b>Pika Digjitale</b><span id="ct"></span></div></footer>
 
 <script>
@@ -203,8 +202,10 @@ const VIDEOT=[
  {n:'Si blihet',skedari:'reklama-blerje.mp4',ku:'#porosit'}
 ];
 const MIRSEARDHJA={
- teksti:'Mirë se vini në Pika Digjitale! Këtu gjeni domain, hosting, lojëra, video dhe reklama për biznesin tuaj.',
- zeri:'zeri.mp3'
+ teksti:'Mirë se vini në Pika Digjitale! Kliko Dëgjo dhe mëso çka ofrojmë, në 27 sekonda.',
+ zeri:'zeri-reklama.mp3',
+ // [sekonda kur nis fjalia, teksti]
+ titrat:[[0,'Biznesi yt ende nuk është online?'],[2.4,'Pika Digjitale i ka të gjitha në një vend!'],[5.5,'Website me domain dhe hosting, nga 180 euro.'],[10.2,'Video për TikTok, nga 15 euro.'],[13.2,'Reklama, nga 60 euro.'],[15.7,'Edhe lojëra dhe aplikacione sipas idesë tënde.'],[19.1,'Në faqen tonë mund të luash, të bisedosh në chat dhe të dëgjosh radio.'],[24.6,'Pika Digjitale. Zgjidh paketën tënde!']]
 };
 const APLIKACIONET=[
  {n:'Mbrojtësit e Kosovës',cmim:'',t:'Lojë 3D me temë nga Kosova: mblidh ushtrinë, zgjidh 10 armë dhe mbro qytetet tona nga bubat gjigante. Lojë e trilluar.',link:'https://pika-digjitale.onrender.com/mbrojtesit.html',video:'reklama-kosova.mp4'},
@@ -249,24 +250,19 @@ $('cp').addEventListener('click',async()=>{
  try{await navigator.clipboard.writeText(text());$('cmsg').textContent='U kopjua. Ngjite në mesazh dhe dërgoje.'}
  catch{getSelection().selectAllChildren($('txt'));$('cmsg').textContent='Teksti u shënua. Kopjoje me dorë.'}});
 const start=d=>{if(d&&Array.isArray(d.sel))S={...S,...d,sel:d.sel.filter(n=>all.includes(n))};for(const k of['nm','bz','ms','dn','dx'])$(k).value=S[k];draw()};
-// Mirëseardhja: chat dhe zë automatik
+// Mirëseardhja: shkrim dhe buton për zërin
 {
- const c=$('chat'),v=new Audio(MIRSEARDHJA.zeri),tx=MIRSEARDHJA.teksti,EV=['pointerup','touchend','click','keydown'];let tm,done=false,halt=false;
- v.preload='auto';
- const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
- $('ctx').innerHTML='<span class="g"></span><span aria-hidden="true"></span>';
- const [full,typed]=$('ctx').children;full.textContent=tx;$('ctx').setAttribute('role','text');$('ctx').setAttribute('aria-label',tx);
- const off=()=>{done=true;EV.forEach(k=>removeEventListener(k,first,true))};
- // Shfletuesi mund ta bllokojë zërin deri te prekja e parë: provojmë prapë derisa të luhet
- const speak=()=>{if(!done)v.play().then(()=>{if(halt)v.pause();else off()}).catch(()=>{})};
- const first=e=>{if(!e.target.closest?.('#cx,video'))speak()};
- const hide=()=>{clearInterval(tm);c.hidden=true};
- const stop=()=>{halt=true;off();v.pause();hide()};
- $('cx').addEventListener('click',stop);c.querySelector('a').addEventListener('click',hide);
- document.addEventListener('play',e=>{if(e.target.tagName==='VIDEO')stop()},true);
- document.addEventListener('visibilitychange',()=>{if(document.hidden)v.pause()});
- EV.forEach(k=>addEventListener(k,first,true));speak();
- setTimeout(()=>{if(halt)return;c.hidden=false;let n=calm?tx.length:0;typed.textContent=tx.slice(0,n);if(!calm)tm=setInterval(()=>{typed.textContent=tx.slice(0,++n);if(n>=tx.length)clearInterval(tm)},28)},500);
+ const c=$('chat'),z=$('zn'),p=$('ctx'),M=MIRSEARDHJA,v=new Audio();v.preload='none';v.src=M.zeri;
+ const ik={p:'<path d="M3 1v14l12-7z"/>',s:'<path d="M2 2h12v12H2z"/>'};
+ const show=on=>{z.innerHTML=`<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">${on?ik.s:ik.p}</svg>${on?'Ndale':'Dëgjo'}`;if(!on)p.textContent=M.teksti};
+ const line=()=>{if(v.paused)return;const t=M.titrat.filter(x=>x[0]<=v.currentTime).pop();if(t&&p.textContent!==t[1])p.textContent=t[1]};
+ const stop=()=>{v.pause();v.currentTime=0;show(false)};
+ const hide=()=>{stop();c.hidden=true};
+ z.addEventListener('click',()=>{if(!v.paused)return stop();show(true);v.play().catch(()=>{show(false);p.textContent='Zëri nuk u hap. Provo edhe një herë.'})});
+ v.addEventListener('timeupdate',line);v.addEventListener('ended',stop);
+ $('cx').addEventListener('click',hide);c.querySelector('a').addEventListener('click',()=>{c.hidden=true});
+ document.addEventListener('play',e=>{if(e.target.tagName==='VIDEO')hide()},true);
+ show(false);setTimeout(()=>{c.hidden=false},500);
 }
 const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
 draw();hot?.ready?hot.ready(start):start(hot?.data);
