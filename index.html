@@ -267,6 +267,8 @@ const start=d=>{if(d&&Array.isArray(d.sel))S={...S,...d,sel:d.sel.filter(n=>all.
  document.addEventListener('play',e=>{if(e.target.tagName==='VIDEO')hide()},true);
  show(false);setTimeout(()=>{c.hidden=false},500);
 }
+// Zgjoje chat-in dhe lojën sapo hapet faqja, që klienti të mos presë kur klikon
+setTimeout(()=>['https://pika-chat.onrender.com/shendeti','https://loja1-39re.onrender.com/'].forEach(u=>fetch(u,{mode:'no-cors',cache:'no-store'}).catch(()=>{})),1500);
 const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
 draw();hot?.ready?hot.ready(start):start(hot?.data);
 }
