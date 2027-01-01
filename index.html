@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pika Digjitale</title>
-<meta name="description" content="Pika Digjitale: aplikacione, domain, hosting, reklama për TikTok dhe Instagram, dhe video editing.">
+<meta name="description" content="Pika Digjitale: domain, hosting, lojëra dhe aplikacione, video editing dhe reklama për TikTok e Instagram.">
 <meta property="og:title" content="Pika Digjitale">
 <meta property="og:description" content="Biznesi yt online, nga domain-i te reklama.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600&display=swap">
@@ -76,14 +76,16 @@ h1{font-size:clamp(34px,6vw,52px)}.hero p{margin:16px 0 22px;font-size:17px;max-
 </div></section>
 
 <style>
-.list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 32px;margin-top:32px}
-.list article{display:flex;flex-direction:column;gap:10px;border-top:2px solid var(--ink);padding-top:16px}
-.list p{color:var(--mute)}.list ul{margin:0;padding-left:18px;flex:1}
-.pick{align-self:start;min-height:44px;padding:8px 16px;border:2px solid var(--link);border-radius:6px;background:none;color:var(--link);font:600 16px Inter,system-ui,sans-serif;cursor:pointer}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.jump a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:6px;background:var(--soft);color:var(--link);font-weight:600;text-decoration:none}
+.cat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 48px;border-top:2px solid var(--ink);padding-top:24px;margin-top:48px}
+.cat h3{font-size:28px}.cat>div>p{color:var(--mute);margin-top:10px}.cat small{display:block;font-size:14px;color:var(--mute);margin-top:12px}
+.pk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:center;padding:0 0 20px;margin-bottom:20px;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+.pk:last-child{border:0;margin:0;padding:0}.pk h4{margin:0;font:600 19px/1.25 "Space Grotesk",system-ui,sans-serif}.pk ul{margin:6px 0 0;padding-left:18px}
+.pick{min-height:44px;padding:8px 16px;border:2px solid var(--link);border-radius:6px;background:none;color:var(--link);font:600 16px Inter,system-ui,sans-serif;cursor:pointer;align-self:start}
 .pick[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
-@media(max-width:900px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.list{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.cat{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="sherbimet"><div class="in"><h2>Zgjidh çfarë të duhet</h2><div class="list" id="srv"></div></div></section>
+<section class="band" id="sherbimet"><div class="in"><h2>Zgjidh çfarë të duhet</h2><p style="margin-top:12px">Çmimi sipas kërkesës dhe marrëveshjes. Zgjidh një ose disa paketa dhe na i dërgo.</p><nav class="jump" id="jump" aria-label="Kategoritë"></nav><div id="srv"></div></div></section>
 
 <style>
 .dom{background:var(--hot);color:#0b0d14}.dom .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:center}
@@ -109,16 +111,16 @@ h1{font-size:clamp(34px,6vw,52px)}.hero p{margin:16px 0 22px;font-size:17px;max-
 <style>
 .ord{background:var(--soft)}.ord .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px}
 .ord fieldset{border:0;padding:0;margin:22px 0}.ord legend,.ord label.f{font-weight:600;display:block;margin-bottom:6px}
-.chk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}.chk label{display:flex;gap:10px;align-items:center;min-height:44px}.chk input{width:20px;height:20px;accent-color:var(--blue);flex:none}
+.chk{list-style:none;margin:0;padding:0}.chk li{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px}.chk a{color:var(--link)}.rm{min-height:44px;padding:0 8px;border:0;background:none;color:var(--link);font:600 15px Inter,sans-serif;text-decoration:underline;cursor:pointer}
 .ord input[type=text],.ord textarea{width:100%;min-height:48px;border:1.500px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,sans-serif;padding:10px 12px;margin-bottom:16px}
 .out{background:var(--blue);color:#fff;border-radius:10px;padding:24px;align-self:start;position:sticky;top:80px}
 .out pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.55 Inter,sans-serif;margin:14px 0 20px}.out .btn{margin:0 8px 8px 0}.out .ad{margin:4px 0 12px;overflow-wrap:anywhere}
 footer{background:#0b0d14;color:#fff;padding-block:28px}footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
-@media(max-width:760px){.ord .in{grid-template-columns:minmax(0,1fr)}.out{position:static}}@media(max-width:380px){.chk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.ord .in{grid-template-columns:minmax(0,1fr)}.out{position:static}}
 </style>
 <section class="band ord" id="porosit"><div class="in">
 <form id="of"><h2>Na trego çfarë të duhet</h2>
-<fieldset><legend>Shërbimet</legend><div class="chk" id="chk"></div></fieldset>
+<fieldset><legend>Paketat që zgjodhe</legend><ul class="chk" id="chk"></ul></fieldset>
 <label class="f" for="nm">Emri yt</label><input type="text" id="nm" autocomplete="name">
 <label class="f" for="bz">Biznesi</label><input type="text" id="bz" autocomplete="organization">
 <label class="f" for="ms">Detaje</label><textarea id="ms" rows="4" placeholder="Çfarë do, për kur dhe sa është buxheti"></textarea></form>
@@ -132,13 +134,26 @@ footer{background:#0b0d14;color:#fff;padding-block:28px}footer .in{display:flex;
 // ====== NDRYSHO KËTU ======
 const KONTAKT={whatsapp:'',email:'toni-boy-z@postribe.com'}; // whatsapp: vetëm shifra me kod shteti
 const SHERBIMET=[
- {n:'Aplikacione',cmim:'',t:'Aplikacion gati ose i bërë për ty.',l:['Për telefon dhe web','Lojëra dhe mjete biznesi','Ndihmë me publikimin']},
- {n:'Domain',cmim:'',t:'Emri i faqes sate në internet.',l:['Kontroll nëse është i lirë','Regjistrim në emrin tënd','Lidhje me faqen']},
- {n:'Hosting',cmim:'',t:'Vendi ku faqja jote rri online.',l:['Vendosja e faqes','Certifikatë SSL','Ndihmë kur ka problem']},
- {n:'Reklama në TikTok',cmim:'',t:'Video të shkurtra për klientët e tu.',l:['Ide dhe skenar','Video vertikale','Vendosja e fushatës']},
- {n:'Reklama në Instagram',cmim:'',t:'Postime, story dhe reels për biznesin.',l:['Dizajn i postimeve','Reels dhe story','Zgjedhja e audiencës']},
- {n:'Reklama për kompani',cmim:'',t:'Material reklamues për markën tënde.',l:['Video prezantuese','Banera dhe postera','Plan reklamimi']},
- {n:'Video editing',cmim:'',t:'Ti dërgon xhirimet, ne i montojmë.',l:['Prerje dhe efekte','Titra dhe muzikë','Format për çdo rrjet']}
+ {id:'domain-paketa',n:'Domain',t:'Emri me të cilin klientët e gjejnë biznesin tënd në internet.',x:'Domain-i rinovohet çdo vit.',p:[
+  {n:'Domain i ri',l:['Kontrollojmë nëse emri është i lirë','E regjistrojmë në emrin tënd']},
+  {n:'Domain me email biznesi',l:['Domain i ri','Email si info@biznesi-yt.com']},
+  {n:'Transferim domain-i',l:['Ke tashmë domain? E lidhim me faqen e re','Mund ta kalojmë edhe te një ofrues tjetër']}]},
+ {id:'hosting',n:'Hosting',t:'Vendi ku faqja jote rri online, ditë e natë.',x:'',p:[
+  {n:'Hosting Start',l:['Për një faqe të thjeshtë prezantimi','Vendosja online dhe certifikatë SSL']},
+  {n:'Hosting Biznes',l:['Për faqe me shumë përmbajtje','SSL, kopje rezervë dhe ndihmë me ndryshimet']},
+  {n:'Website + domain + hosting',l:['Krejt në një paketë','Ta ndërtojmë faqen dhe ta dorëzojmë online']}]},
+ {id:'lojera',n:'Lojëra dhe aplikacione',t:'I ndërtojmë sipas idesë sate, për telefon dhe web.',x:'',p:[
+  {n:'Lojë për telefon dhe web',l:['Strategji, aventurë, kuiz ose enigmë','Luhet me prekje, direkt nga një link']},
+  {n:'Lojë për reklamë të biznesit',l:['Lojë e shkurtër me logon dhe ngjyrat e tua','E ndan me klientët në rrjete sociale']},
+  {n:'Aplikacion biznesi',l:['Porosi, rezervime ose katalog produktesh','Me panel ku i sheh të dhënat']}]},
+ {id:'video',n:'Video editing',t:'Ti na dërgon xhirimet, ne ta kthejmë videon gati për publikim.',x:'Përdorim muzikë që lejohet për reklama.',p:[
+  {n:'Video e shkurtër',l:['Për TikTok, Reels dhe Shorts','Prerje, titra, muzikë dhe efekte']},
+  {n:'Video e gjatë',l:['Për YouTube, evente ose intervista','Montazh, rregullim ngjyrash dhe zëri']},
+  {n:'Paketë mujore videosh',l:['Disa video çdo muaj, me stil të njëjtë','Numrin e caktojmë bashkë']}]},
+ {id:'reklama',n:'Reklama',t:'Nga ideja te publikimi, për biznese të vogla dhe kompani.',x:'Buxheti që i paguhet TikTok-ut ose Instagram-it është i ndarë nga puna jonë.',p:[
+  {n:'Reklamë në TikTok',l:['Ide, skenar dhe video vertikale','Vendosja e fushatës dhe zgjedhja e audiencës']},
+  {n:'Reklamë në Instagram',l:['Postime, story dhe reels','Vendosja e fushatës dhe raport në fund']},
+  {n:'Reklamë për kompani',l:['Video prezantuese, banera dhe postera','Plan për disa rrjete njëkohësisht']}]}
 ];
 const APLIKACIONET=[
  {n:'Mbrojtja e Planetit',cmim:'',t:'Lojë strategjie: vendos topa, raketa dhe lazer, dhe mbroje planetin nga armiqtë e ajrit dhe tokës.',link:'https://loja1-39re.onrender.com',
@@ -148,34 +163,34 @@ const APLIKACIONET=[
 const $=i=>document.getElementById(i),h=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const pr=c=>c?h(c):'Çmimi sipas kërkesës dhe marrëveshjes';
 const btn=(n,t)=>`<button class="pick" type="button" data-s="${h(n)}" aria-label="${h(t+': '+n)}" aria-pressed="false">${t}</button>`;
-$('srv').innerHTML=SHERBIMET.map(s=>`<article><h3>${h(s.n)}</h3><p>${h(s.t)}</p><ul>${s.l.map(x=>`<li>${h(x)}</li>`).join('')}</ul><b>${pr(s.cmim)}</b>${btn(s.n,'Zgjidh')}</article>`).join('');
+$('jump').innerHTML=SHERBIMET.map(c=>`<a href="#${c.id}">${h(c.n)}</a>`).join('');
+$('srv').innerHTML=SHERBIMET.map(c=>`<section class="cat" id="${c.id}"><div><h3>${h(c.n)}</h3><p>${h(c.t)}</p>${c.x?`<small>${h(c.x)}</small>`:''}</div><div>${c.p.map(k=>`<article class="pk"><div><h4>${h(k.n)}</h4><ul>${k.l.map(x=>`<li>${h(x)}</li>`).join('')}</ul></div>${btn(k.n,'Zgjidh')}</article>`).join('')}</div></section>`).join('');
 $('apps').innerHTML=APLIKACIONET.map(a=>`<article class="app">${a.foto||''}<div><h3>${h(a.n)}</h3><p>${h(a.t)}</p><b>Në shitje. ${pr(a.cmim)}</b>${a.link?`<a class="btn" href="${h(a.link)}">Luaje tani</a>`:''}${btn(a.n,'Dua ta blej')}</div></article>`).join('');
-const all=[...SHERBIMET,{n:'Aplikacion me porosi'},...APLIKACIONET].map(x=>x.n);
-$('chk').innerHTML=all.map((n,i)=>`<label><input type="checkbox" id="k${i}" value="${h(n)}">${h(n)}</label>`).join('');
+const all=[...SHERBIMET.flatMap(c=>c.p),{n:'Aplikacion me porosi'},...APLIKACIONET].map(x=>x.n);
 $('ct').textContent=[KONTAKT.whatsapp&&'WhatsApp: +'+KONTAKT.whatsapp,KONTAKT.email].filter(Boolean).join(' · ')||'Aplikacione, domain, hosting, reklama, video';
 let S={sel:[],dom:'',dn:'',dx:'.com',nm:'',bz:'',ms:''};
-const text=()=>['Përshëndetje! Më intereson:',...(S.sel.length?S.sel.map(n=>'• '+n+(n==='Domain'&&S.dom?': '+S.dom:'')):['• (zgjidh një shërbim)']),S.nm&&'Emri: '+S.nm,S.bz&&'Biznesi: '+S.bz,S.ms&&'Detaje: '+S.ms].filter(Boolean).join('\n');
+const text=()=>['Përshëndetje! Më intereson:',...(S.sel.length?S.sel.map(n=>'• '+n+(n==='Domain i ri'&&S.dom?': '+S.dom:'')):['• (zgjidh një paketë)']),S.nm&&'Emri: '+S.nm,S.bz&&'Biznesi: '+S.bz,S.ms&&'Detaje: '+S.ms].filter(Boolean).join('\n');
 const draw=()=>{
  document.querySelectorAll('.pick').forEach(b=>{const on=S.sel.includes(b.dataset.s);b.setAttribute('aria-pressed',on);b.dataset.t??=b.textContent;b.textContent=on?'U zgjodh':b.dataset.t});
- document.querySelectorAll('#chk input').forEach(c=>c.checked=S.sel.includes(c.value));
+ $('chk').innerHTML=S.sel.length?S.sel.map(n=>`<li><span>${h(n)}</span><button type="button" class="rm" data-r="${h(n)}" aria-label="Hiqe: ${h(n)}">Hiqe</button></li>`).join(''):'<li><a href="#sherbimet">Shko te paketat dhe zgjidh një</a></li>';
  $('txt').textContent=text();
  if(KONTAKT.email)$('em').innerHTML=`<a class="btn y" href="mailto:${KONTAKT.email}?subject=${encodeURIComponent('Kërkesë për Pika Digjitale')}&body=${encodeURIComponent(text())}">Dërgo me email</a><p class="ad">Ose kopjoje dhe dërgoje te ${h(KONTAKT.email)}</p>`;
  if(KONTAKT.whatsapp)$('wa').innerHTML=`<a class="btn y" href="https://wa.me/${KONTAKT.whatsapp}?text=${encodeURIComponent(text())}">Dërgo në WhatsApp</a>`;
 };
 const flip=n=>{S.sel=S.sel.includes(n)?S.sel.filter(x=>x!==n):[...S.sel,n];draw()};
 document.addEventListener('click',e=>{const b=e.target.closest('.pick');if(b)flip(b.dataset.s)});
-$('chk').addEventListener('change',e=>flip(e.target.value));
+$('chk').addEventListener('click',e=>{const b=e.target.closest('.rm');if(b)flip(b.dataset.r)});
 for(const k of['nm','bz','ms','dn','dx'])$(k).addEventListener('input',e=>{S[k]=e.target.value;draw()});
 $('of').addEventListener('submit',e=>e.preventDefault());
 $('df').addEventListener('submit',e=>{e.preventDefault();
  const d=$('dn').value.trim().toLowerCase().replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/\.[a-z.]+$/,'');
  if(!/^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$/.test(d)){$('dmsg').textContent='Përdor vetëm shkronja a–z, numra dhe vizë.';return}
- S.dom=d+$('dx').value;if(!S.sel.includes('Domain'))S.sel.push('Domain');$('dmsg').textContent=S.dom+' u shtua te kërkesa.';draw()});
+ S.dom=d+$('dx').value;if(!S.sel.includes('Domain i ri'))S.sel.push('Domain i ri');$('dmsg').textContent=S.dom+' u shtua te kërkesa.';draw()});
 $('cp').addEventListener('click',async()=>{
- if(!S.sel.length){$('cmsg').textContent='Zgjidh së paku një shërbim.';return}
+ if(!S.sel.length){$('cmsg').textContent='Zgjidh së paku një paketë.';return}
  try{await navigator.clipboard.writeText(text());$('cmsg').textContent='U kopjua. Ngjite në mesazh dhe dërgoje.'}
  catch{getSelection().selectAllChildren($('txt'));$('cmsg').textContent='Teksti u shënua. Kopjoje me dorë.'}});
-const start=d=>{if(d&&Array.isArray(d.sel))S={...S,...d};for(const k of['nm','bz','ms','dn','dx'])$(k).value=S[k];draw()};
+const start=d=>{if(d&&Array.isArray(d.sel))S={...S,...d,sel:d.sel.filter(n=>all.includes(n))};for(const k of['nm','bz','ms','dn','dx'])$(k).value=S[k];draw()};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
 draw();hot?.ready?hot.ready(start):start(hot?.data);
 }
