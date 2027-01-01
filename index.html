@@ -6,6 +6,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='14 -2 172 164' aria-hidden='true'%3E%3Cpolygon points='100.0,30.0 105.0,24.0 106.0,14.0 110.0,6.0 117.0,1.5 124.0,3.5 130.0,8.5 136.0,14.5 128.0,13.5 124.5,16.0 127.5,19.5 120.0,20.0 116.5,25.0 117.0,32.0 122.0,38.0 130.0,33.0 139.0,22.0 150.0,-1.0 153.0,16.0 163.0,5.0 162.0,23.0 173.0,16.0 169.0,33.0 180.0,30.0 172.0,44.0 183.0,47.0 171.0,56.0 179.0,64.0 165.0,67.0 171.0,78.0 157.0,77.0 159.0,88.0 146.0,83.0 138.0,76.0 127.0,74.0 120.0,82.0 119.0,92.0 128.0,95.0 136.0,101.0 147.0,99.0 141.0,106.0 149.0,113.0 138.0,112.0 137.0,123.0 130.0,112.0 120.0,107.0 114.0,110.0 118.0,122.0 128.0,132.0 117.0,133.0 121.0,148.0 110.0,142.0 107.0,159.0 100.0,148.0 93.0,159.0 90.0,142.0 79.0,148.0 83.0,133.0 72.0,132.0 82.0,122.0 86.0,110.0 80.0,107.0 70.0,112.0 63.0,123.0 62.0,112.0 51.0,113.0 59.0,106.0 53.0,99.0 64.0,101.0 72.0,95.0 81.0,92.0 80.0,82.0 73.0,74.0 62.0,76.0 54.0,83.0 41.0,88.0 43.0,77.0 29.0,78.0 35.0,67.0 21.0,64.0 29.0,56.0 17.0,47.0 28.0,44.0 20.0,30.0 31.0,33.0 27.0,16.0 38.0,23.0 37.0,5.0 47.0,16.0 50.0,-1.0 61.0,22.0 70.0,33.0 78.0,38.0 83.0,32.0 83.5,25.0 80.0,20.0 72.5,19.5 75.5,16.0 72.0,13.5 64.0,14.5 70.0,8.5 76.0,3.5 83.0,1.5 90.0,6.0 94.0,14.0 95.0,24.0' fill='%23e3202f'/%3E%3C/svg%3E">
 <title>Pika Digjitale</title>
 <meta name="description" content="Pika Digjitale: domain, hosting, lojëra dhe aplikacione, video editing dhe reklama për TikTok e Instagram.">
+<meta property="og:image" content="https://pika-digjitale.onrender.com/pamja.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:title" content="Pika Digjitale">
 <meta property="og:description" content="Biznesi yt online, nga domain-i te reklama.">
 <style>
@@ -49,6 +51,7 @@ h1{font-size:clamp(34px,6vw,52px)}.hero p{margin:16px 0 22px;font-size:17px;max-
 .sh2 p.i{margin:14px 0 24px;max-width:46ch;color:var(--mute)}.sh2 label,.sh2 legend{display:block;font-weight:600;margin-bottom:8px;padding:0}
 .sh2 input[type=text],.sh2 select{width:100%;min-height:52px;border:1.5px solid #6a70d8;border-radius:14px;background:#0e1033;color:#fff;font:17px var(--txt);padding:10px 14px;margin-bottom:18px}
 .sh2 fieldset{border:0;margin:0 0 22px;padding:0}.ngj{display:flex;gap:12px;flex-wrap:wrap}.ngj label{margin:0;width:48px;height:48px;position:relative}.ngj input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.ngj span{display:block;width:100%;height:100%;border-radius:50%;border:3px solid #191c4d;outline:2px solid transparent}.ngj input:checked+span{outline-color:#fff}.ngj input:focus-visible+span{outline:3px solid var(--hot)}
+.dsh{margin-top:26px;padding-top:20px;border-top:1px solid var(--ln)}.dsh p{font-weight:600;margin-bottom:10px}.dsh div{display:flex;flex-wrap:wrap;gap:10px}.dsh .btn{background:#0b7a3e}.dsh [role=status]{font-weight:400;color:var(--mute);margin:10px 0 0;min-height:1.5em;overflow-wrap:anywhere}
 .sh2 small{display:block;margin-top:12px;color:var(--mute);font-size:14px}
 .cel{--c:#d4101e;width:min(100%,310px);margin:auto;background:#05061a;border-radius:44px;padding:11px;box-shadow:0 24px 60px #05061a90}
 .cel .ek{background:#fff;color:#14161f;border-radius:34px;overflow:hidden;display:flex;flex-direction:column;min-height:590px}
@@ -62,7 +65,8 @@ h1{font-size:clamp(34px,6vw,52px)}.hero p{margin:16px 0 22px;font-size:17px;max-
 <label for="sn">Emri i biznesit</label><input type="text" id="sn" maxlength="28" placeholder="p.sh. Kafe Dardania" autocomplete="organization">
 <label for="sl">Çfarë biznesi ke?</label><select id="sl"></select>
 <fieldset><legend>Ngjyra</legend><div class="ngj" id="ngj"></div></fieldset>
-<button class="btn y" type="button" id="sb">Dua një faqe të tillë</button><small>Ky është vetëm shembull. Faqen e vërtetë e bëjmë me fotot dhe tekstet e tua.</small></div>
+<button class="btn y" type="button" id="sb">Dua një faqe të tillë</button><small>Ky është vetëm shembull. Faqen e vërtetë e bëjmë me fotot dhe tekstet e tua.</small>
+<div class="dsh"><p>Njeh dikë me biznes? Dërgoja këtë shembull.</p><div><a class="btn" id="dw" target="_blank" rel="noopener" href="https://wa.me/">Dërgo në WhatsApp</a><button class="pick" type="button" id="dk">Kopjo linkun</button></div><p role="status" id="dm"></p></div></div>
 <div class="cel" id="cel" role="img" aria-label="Shembull i faqes në telefon"><div class="ek"><div class="ur" id="su"></div><div class="kr"><b id="s1"></b><i></i></div><div class="ba"><h3 id="s2"></h3><p id="s3"></p><em id="s4"></em><div id="s5"></div></div><ul id="s6"></ul></div></div></div></section>
 
 <style>
@@ -292,6 +296,7 @@ $('ct').textContent=[KONTAKT.whatsapp&&'WhatsApp: +'+KONTAKT.whatsapp,KONTAKT.em
 const nga=n=>{const k=SHERBIMET.flatMap(c=>c.p).find(x=>x.n===n);return k&&k.cmim?' (nga '+k.cmim+')':''};
 if(KONTAKT.whatsapp)document.querySelectorAll('.wh').forEach(x=>x.innerHTML=`<a class="btn o" href="https://wa.me/${h(KONTAKT.whatsapp)}">WhatsApp</a>`);
 const qete=matchMedia('(prefers-reduced-motion:reduce)').matches,PIKA={thuaj(){},ndal(){}};
+const DERGUAR=new URLSearchParams(location.search).get('b')?.trim().slice(0,28); // emri nga linku që dërgon një shok
 let fitimi=null;const ruajtur=()=>{if(!fitimi)try{fitimi=JSON.parse(localStorage.getItem('pika-fito'))}catch{}return fitimi},ruaj=x=>{fitimi=x;try{localStorage.setItem('pika-fito',JSON.stringify(x))}catch{}},fito=()=>{const x=ruajtur();return x&&x.d>Date.now()?x:null},data=d=>{d=new Date(d);return d.getDate()+'.'+(d.getMonth()+1)+'.'+d.getFullYear()};
 let S={sel:[],dom:'',dn:'',dx:'.com',nm:'',bz:'',ms:'',pm:''};
 const text=()=>['Përshëndetje! Më intereson:',...(S.sel.length?S.sel.map(n=>'• '+n+(n==='Domain i ri'&&S.dom?': '+S.dom:'')+nga(n)):[fito()?.pa?'• Shpërblimin nga rrotulla':'• (zgjidh një paketë)']),fito()&&'Shpërblimi nga rrotulla: '+fito().n+' (vlen deri më '+data(fito().d)+')',S.pm&&'Shembulli që më pëlqeu: '+S.pm,S.nm&&'Emri: '+S.nm,S.bz&&'Biznesi: '+S.bz,S.ms&&'Detaje: '+S.ms].filter(Boolean).join('\n');
@@ -329,7 +334,7 @@ const start=d=>{if(d&&Array.isArray(d.sel))S={...S,...d,sel:d.sel.filter(n=>all.
  v.addEventListener('timeupdate',line);v.addEventListener('ended',stop);
  $('cx').addEventListener('click',hide);c.querySelector('a').addEventListener('click',hide);
  document.addEventListener('play',e=>{if(e.target.tagName==='VIDEO')hide()},true);
- show(false);setTimeout(()=>{c.hidden=false},500);
+ show(false);if(!DERGUAR)setTimeout(()=>{c.hidden=false},500);
 }
 // ====== Shihe biznesin tënd online ======
 {
@@ -353,12 +358,18 @@ const start=d=>{if(d&&Array.isArray(d.sel))S={...S,...d,sel:d.sel.filter(n=>all.
  sl.innerHTML=Object.entries(LL).map(([k,v])=>`<option value="${k}">${v.n}</option>`).join('');
  $('ngj').innerHTML=NG.map((x,i)=>`<label><input type="radio" name="ngj" value="${i}" aria-label="Ngjyra ${x[1]}"${i?'':' checked'}><span style="background:${x[0]}"></span></label>`).join('');
  const slug=s=>s.toLowerCase().replace(/ë/g,'e').replace(/ç/g,'c').normalize('NFD').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
- const vizato=()=>{const k=LL[sl.value],n=sn.value.trim()||'Biznesi yt';$('cel').style.setProperty('--c',NG[c][0]);$('cel').style.setProperty('--a',NG[c][0]);
+ const linku=()=>(/^https?:/.test(location.protocol)?location.origin+location.pathname:'https://pika-digjitale.onrender.com/')+'?'+new URLSearchParams({b:sn.value.trim(),l:sl.value,n:c});
+ const vizato=()=>{$('dm').textContent='';$('dw').href='https://wa.me/?text='+encodeURIComponent(`Shiko si mund të duket ${sn.value.trim()} online 😊 ${linku()}`);const k=LL[sl.value],n=sn.value.trim()||'Biznesi yt';$('cel').style.setProperty('--c',NG[c][0]);$('cel').style.setProperty('--a',NG[c][0]);
   $('su').textContent='www.'+(slug(n)||'biznesi-yt')+'.com';$('s1').textContent=n;$('s2').textContent=k.h;$('s3').textContent=k.p;$('s4').textContent=k.b;$('s5').innerHTML=`<svg viewBox="0 0 300 170">${k.a}</svg>`;$('s6').innerHTML=k.l.map(x=>`<li>${x}</li>`).join('');
   $('cel').setAttribute('aria-label',`Shembull i faqes në telefon: ${n}, ${k.h}`)};
  sn.addEventListener('input',vizato);sl.addEventListener('change',vizato);$('ngj').addEventListener('change',e=>{c=+e.target.value;vizato()});
  $('sb').addEventListener('click',()=>{const n=sn.value.trim(),w='Website + domain + hosting';if(!S.sel.includes(w))S.sel.push(w);if(n){S.bz=n;$('bz').value=n}
   S.pm=`${LL[sl.value].n}, ngjyra ${NG[c][1]}`;draw();$('porosit').scrollIntoView();PIKA.thuaj('E shtova te kërkesa jote!',true)});
+ const pa=()=>{if(sn.value.trim())return false;$('dm').textContent='Shkruaje së pari emrin e biznesit.';sn.focus();return true};
+ $('dw').addEventListener('click',e=>{if(pa())e.preventDefault()});
+ $('dk').addEventListener('click',async()=>{if(pa())return;try{await navigator.clipboard.writeText(linku());$('dm').textContent='Linku u kopjua. Ngjite ku të duash.'}catch{$('dm').textContent=linku()}});
+ if(DERGUAR){const q=new URLSearchParams(location.search);sn.value=DERGUAR;if(Object.hasOwn(LL,q.get('l')))sl.value=q.get('l');const i=+q.get('n');if(NG[i]){c=i;document.querySelectorAll('#ngj input')[i].checked=true}
+  setTimeout(()=>{(innerWidth<761?$('cel'):$('shihe')).scrollIntoView({block:'center',behavior:'instant'});PIKA.thuaj('Kështu mund të duket '+DERGUAR+'!',true)},700)}
  vizato();
 }
 // ====== Rrotulla e fatit ======
